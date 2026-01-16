@@ -31,4 +31,4 @@ Antes da análise e aplicação das regras de negócio, a base apresentava uma *
 
 
 ### Cenário Otimizado:
-Ao implementar políticas para corrigir esses gargalos (como incentivar a migração para contratos anuais e melhorar a eficiência do call center), a taxa de cancelamento projetada cai para **12,2%**, uma **redução total de 44,6 pontos percentuais**.
+Ao implementar políticas estratégicas para mitigar os 4 gargalos críticos identificados — eliminando contratos mensais, otimizando o atendimento do call center, reduzindo atrasos de pagamento e adaptando a retenção por faixa etária — a taxa de cancelamento projetada cai de 56,8% para 12,2%. Esta intervenção representa uma recuperação de 44,6 pontos percentuais na base de clientes.
